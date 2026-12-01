@@ -1,0 +1,1 @@
+Привет, это мой запрет и он безопасен там почти всё работает так же вирус тотал который заблокан в рф/Hi, this is my ban, and it’s safe — almost everything works there, just like in Virus Total, which is blocked in Russia.
